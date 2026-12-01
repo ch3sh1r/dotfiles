@@ -11,7 +11,7 @@ Pill {
     property bool compact: false
 
     Label {
-        text: Qt.formatDateTime(root.backend.date, root.compact ? "HH:mm" : "dddd yyyy-MM-dd HH:mm")
+        text: Qt.formatDateTime(root.backend.date, root.compact ? "MM-dd HH:mm" : "dddd yyyy-MM-dd HH:mm")
         color: Theme.fgBright
     }
 
