@@ -15,15 +15,17 @@ local monitors = {
 	{
 		output = "desc:Dell Inc. DELL U2724D 6JWF934",
 		mode = "2560x1440@59.95",
-		position = "2720x1053",
-		scale = 1,
-		transform = 3,
+		position = "2720x1240",
+		scale = 1.0,
+		vrr = 0,
+		transform = 3
 	},
 	{
 		output = "desc:Dell Inc. DELL U2724DE 7FV0B34",
 		mode = "2560x1440@59.95",
 		position = "4160x1606",
 		scale = 1,
+		vrr = 0
 	},
 
 	-- Fallback for new displays.
